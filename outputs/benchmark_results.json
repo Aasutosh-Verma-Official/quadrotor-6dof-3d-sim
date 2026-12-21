@@ -1,0 +1,60 @@
+{
+  "rrt_star_3d": {
+    "num_waypoints": 10,
+    "path_length_m": 14.726173215329041,
+    "planning_time_ms": 385.4111390101025
+  },
+  "minimum_snap": {
+    "total_time_s": 14.903860625495055,
+    "num_segments": 13,
+    "integrated_squared_snap": 2503.852313611375,
+    "max_speed_mps": 2.181754577965199,
+    "max_accel_mps2": 3.7213537580552116
+  },
+  "ekf_3d": {
+    "ekf_rmse_3d_m": 0.033072261940941185,
+    "dr_rmse_3d_m": 13.956546691407375,
+    "rmse_reduction_pct": 99.7630340608447,
+    "ekf_max_err_m": 0.07252462219953933,
+    "dr_max_err_m": 34.400997604224926,
+    "ekf_axis_rmse_m": {
+      "x": 0.018237601796356,
+      "y": 0.018266726383510436,
+      "z": 0.02067585785010486
+    },
+    "accepted_beacon_updates": 808,
+    "rejected_beacon_outliers": 24
+  },
+  "controllers": {
+    "Cascaded PID": {
+      "rmse_3d_m": 0.20147594413277808,
+      "max_error_m": 0.39651160400424473,
+      "gust_peak_error_m": 0.39651160400424473,
+      "payload_drop_peak_error_m": 0.33514937686150853,
+      "final_error_m": 0.07010042356840022,
+      "mean_thrust_N": 14.471698697712348,
+      "torque_rms_Nm": 0.04838866455642584,
+      "collision_steps": 0
+    },
+    "12-State LQR": {
+      "rmse_3d_m": 0.11372800882595592,
+      "max_error_m": 0.30599611880014504,
+      "gust_peak_error_m": 0.30599611880014504,
+      "payload_drop_peak_error_m": 0.15301206053699054,
+      "final_error_m": 0.06539273506563291,
+      "mean_thrust_N": 14.213150543173484,
+      "torque_rms_Nm": 0.030780505664333956,
+      "collision_steps": 0
+    },
+    "Geometric SE(3)": {
+      "rmse_3d_m": 0.07062708669748215,
+      "max_error_m": 0.21383873363907127,
+      "gust_peak_error_m": 0.21383873363907127,
+      "payload_drop_peak_error_m": 0.11085568471637428,
+      "final_error_m": 0.04331179841522175,
+      "mean_thrust_N": 14.176003528942992,
+      "torque_rms_Nm": 0.05001795009915743,
+      "collision_steps": 0
+    }
+  }
+}
